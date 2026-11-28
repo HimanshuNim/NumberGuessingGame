@@ -115,11 +115,11 @@ public class NumberGuessingGame extends JFrame {
         }
 
         if(number>randomNumber){
-            result.setText("Number is Greater!");
+            result.setText("Number is Greater than this!");
             totalAttempts--;
 
         }else if(number<randomNumber){
-            result.setText("Number is Smaller!");
+            result.setText("Number is Smaller than this!");
         }else {
             result.setText("Congratulation ! You Win!");
             JOptionPane.showMessageDialog(null,"Win! \n Number was : "+randomNumber);
