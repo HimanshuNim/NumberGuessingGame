@@ -109,7 +109,7 @@ public class NumberGuessingGame extends JFrame {
         }
 
         if(number<1||number>100){
-            JOptionPane.showMessageDialog(null,"Plaese Choose a Number Between 1 to 100");
+            JOptionPane.showMessageDialog(null,"Please Choose a Number Between 1 to 100");
             userGuess.setText("");
 
         }
