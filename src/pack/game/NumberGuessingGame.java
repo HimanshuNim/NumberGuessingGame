@@ -108,29 +108,33 @@ public class NumberGuessingGame extends JFrame {
             return;
         }
 
-        if(number<1||number>100){
+        if(number < 1 || number > 100){
             JOptionPane.showMessageDialog(null,"Please Choose a Number Between 1 to 100");
             userGuess.setText("");
-
+            return;
         }
 
-        if(number>randomNumber){
+        if(number > randomNumber){
             result.setText("Number is Greater than this!");
-            totalAttempts--;
 
-        }else if(number<randomNumber){
+        }else if(number < randomNumber){
             result.setText("Number is Smaller than this!");
+
         }else {
-            result.setText("Congratulation ! You Win!");
+            result.setText("Congratulations! You Win!");
             JOptionPane.showMessageDialog(null,"Win! \n Number was : "+randomNumber);
             check.setEnabled(false);
+            return;
         }
+
+        totalAttempts--;
         userGuess.setText("");
         attempts.setText("Attempts: "+totalAttempts);
 
-        if(totalAttempts<=0){
-            JOptionPane.showMessageDialog(null,"You Loss!\n Number Was: "+randomNumber);
-
+        if(totalAttempts <= 0){
+            JOptionPane.showMessageDialog(null,"You Lose!\nNumber Was: "+randomNumber);
+            check.setEnabled(false);
+            userGuess.setText("");
         }
     }
 
